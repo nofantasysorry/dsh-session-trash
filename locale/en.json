@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session trash",
+    "description": "Hides workspace sessions with DSH's standard archive and deletes them after 30 days, keeping them recoverable until then. Loaded sessions are not stopped: permanent deletion waits for release.",
+    "detail": "docs/DETAIL.md"
+  }
+}

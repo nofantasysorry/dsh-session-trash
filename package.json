@@ -1,0 +1,61 @@
+{
+  "name": "dsh-session-trash",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A recoverable session trash for DeepSeek Harness workspaces, using native archive and deletion with 30-day retention.",
+  "author": "nofantasysorry",
+  "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "session-management",
+    "trash"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nofantasysorry/dsh-session-trash.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nofantasysorry/dsh-session-trash/issues"
+  },
+  "homepage": "https://github.com/nofantasysorry/dsh-session-trash#readme",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "node --check index.js && node --check client.js && node --check lib/trash-engine.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-context-menu",
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-client-ui-settings-general"
+      ]
+    }
+  }
+}
