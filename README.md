@@ -4,7 +4,13 @@ Adds **Move to trash…** to the workspace session menu and a **Trash** page to 
 
 ## Installation
 
-Install the bundle from this repository:
+Install the published release tarball (no local Git installation is required):
+
+```sh
+dsh plugin --profile desktop add https://github.com/nofantasysorry/dsh-session-trash/archive/refs/tags/v2.0.0.tar.gz
+```
+
+If Git is installed, the repository shorthand works too:
 
 ```sh
 dsh plugin --profile desktop add github:nofantasysorry/dsh-session-trash
